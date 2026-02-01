@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Виртуальные среды
 .venv/
 venv/
@@ -17,3 +18,6 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+=======
+.vscode/
+>>>>>>> 1f2f22f6955adc7aaa08c2409ee76c5b58f020f0
