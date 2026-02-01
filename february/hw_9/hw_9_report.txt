@@ -1,0 +1,62 @@
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+create table Orders (
+	id integer PRIMARY key AUTOINCREMENT,
+	customer_name text not null,
+	order_date text not null,
+	total_amount real not null
+);
+-- Result: запрос успешно выполнен. Заняло 0мс
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+insert into Orders (
+	customer_name,
+	order_date,
+	total_amount
+)
+values 
+	('Cизиков Сигизмунд', '2024-03-12', '15700.30'),
+	('Редьярова Дарья', '2024-04-12', '12300.40')
+	(
+-- Result: near "(": syntax error
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+insert into Orders (
+	customer_name,
+	order_date,
+	total_amount
+)
+values 
+	('Cизиков Сигизмунд', '2024-03-12', '15700.30'),
+	('Редьярова Дарья', '2024-04-12', '12300.40'),
+	('Люблянова Любовь', '2024-05-12', '13400.50'),
+	('Летнова Лана', '2024-06-12', '18900.70');
+-- Result: запрос успешно выполнен. Заняло 0мс, 4 строк изменено
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+select 	customer_name AS 'Имя клиента'
+		count
+-- Result: near "count": syntax error
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+select 	customer_name AS 'Имя клиента',
+		count(*) as 'Количество заказов'
+from Orders
+group by customer_name
+order by count(*) DESC;
+-- Result: 4 строк возвращено за 2мс
+-- ВЫПОЛНЕНИЕ ВСЕ В 'SQL 1*'
+--
+-- At line 1:
+select 	customer_name AS 'Имя клиента',
+		count(*) as 'Количество заказов'
+from Orders
+group by customer_name
+having count(*) > 1
+order by count(*) DESC;
+-- Result: 0 строк возвращено за 2мс

@@ -1,0 +1,25 @@
+SELECT * FROM public.students ORDER BY id ASC
+15:47:59
+UPDATE Students SET course_name = 'Программирование' WHERE course_name = 'Философия';
+15:47:52
+SELECT * FROM public.students ORDER BY id ASC
+15:44:49
+INSERT INTO Students (name, birth_date, email_name, course_name, enrollment_date) VALUES ('Васильева Даша', '1991-05-15', 'dasha.v@yandex.ru', 'Философия', '2023-09-01'), ('Синичкин Владислав', '1992-06-16', 'vl.sinichink@yahoo.ru', 'Математика', '2023-09-01');
+15:44:38
+INSERT INTO Students (name, birth_date, email, course_name, enrollment_date) VALUES ('Васильева Даша', '1991-05-15', 'dasha.v@yandex.ru', 'Философия', '2023-09-01'), ('Синичкин Владислав', '1992-06-16', 'vl.sinichink@yahoo.ru', 'Математика', '2023-09-01');
+15:44:00
+INSERT INTO Students (name, birth_date, email, course_name, enrollment_date) VALUES ('Васильева Даша', '1991-05-15', 'dasha.v@yandex.ru', 'Философия', '2023-09-01'), ('Синичкин Владислав', '1992-06-16', 'vl.sinichink@yahoo.ru', 'Математика', '2023-09-01') );
+15:43:43
+INSERT INTO Students (name, birth_date, email, course_name, enrollment_date) VALUES ('Васильева Даша', '1991-05-15', 'dasha.v@yandex.ru', 'Философия', '2023-09-01'), ('Синичкин Владислав', '1992-06-16', 'vl.sinichink@yahoo.ru', 'Математика', '2023-09-01'), );
+15:42:51
+SELECT * FROM public.students ORDER BY id ASC
+15:37:06
+create table Students ( id serial primary key, name varchar(100) not null, birth_date date not null, email_name varchar(100) unique not null, course_name varchar(100) not null, enrollment_date date not null );
+15:36:00
+SELECT * FROM public.students
+ORDER BY id ASC 
+1
+Total rows: 2
+Query complete 00:00:00.101
+CRLF
+Ln 1, Col 1

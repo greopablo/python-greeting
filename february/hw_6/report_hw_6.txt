@@ -1,0 +1,47 @@
+SELECT * FROM public.students ORDER BY studentid ASC
+15:12:20
+truncate table enrollments, students, courses cascade;
+15:05:31
+select s.firstname, s.lastname, c.coursename from students s, courses c, enrollments e where s.studentid = e.studentid and c.courseid = e.courseid;
+15:00:30
+select s.firstname, s.lastname, c.coursename from students s, courses c, enrollments e where s.studentid = e.studentid and c.courseid = e.courseid;
+14:53:21
+SELECT * FROM public.enrollments
+14:47:02
+insert into enrollments ( studentid, courseid) values (1,1), (2,2);
+14:42:04
+SELECT * FROM public.students ORDER BY studentid ASC
+14:40:19
+SELECT * FROM public.courses ORDER BY courseid ASC
+14:39:55
+SELECT * FROM public.enrollments
+14:39:42
+insert into enrollments (studentid, courseid) values (1, 2) (2,1);
+14:39:25
+SELECT * FROM courses;
+14:37:52
+insert into enrollments (studentid, courseid) values (1, 25), (2, 34);
+14:37:10
+insert into courses (courseid, coursename, credits) values (1, 'Matematics', 124.3), (2, 'Fisics', 234.2);
+14:35:33
+insert into courses (courseid, coursename, credits) values (1, 'Matematics', 124.3) (2, 'Fisics', 234.2);
+14:35:02
+SELECT * FROM public.students ORDER BY studentid ASC
+14:31:55
+insert into students ( studentid, firstname, lastname) values (1,'Вася', 'Жабин'), (2,'Ольга', 'Новгородова');
+14:31:40
+insert into students ( studentid, firstname, lastname) values ( (1,'Вася', 'Жабин'), (2,'Ольга', 'Новгородова') );
+14:31:03
+insert into students ( StudentsID, firstname, lastname) values ( (1,'Вася', 'Жабин'), (2,'Ольга', 'Новгородова') );
+14:30:43
+insert into students ( studentsID, firstname, lastname) values ( (1,'Вася', 'Жабин'), (2,'Ольга', 'Новгородова') );
+14:30:30
+insert into students ( firstname, lastname) values ( (1,'Вася', 'Жабин'), (2,'Ольга', 'Новгородова') );
+14:29:02
+SELECT * FROM public.students
+ORDER BY studentid ASC 
+1
+Total rows: 2
+Query complete 00:00:00.098
+CRLF
+Ln 1, Col 2

@@ -1,0 +1,31 @@
+select course_name, Count(*) as number_of_students from Students group by course_name having count(*) > 1;
+16:46:16
+select Программирование, Count(*) as number_of_students from Students group by Программирование having count(*) > 1;
+16:44:51
+SELECT * FROM public.students ORDER BY id ASC
+16:40:51
+insert into students ( name, birth_date, email, course_name, enrollment_date ) values ('Васильев Федор', '1989-03-12', 'vasya_f@yandex.ru', 'Программирование', '2025-11-01'), ('Успехова Удача', '1989-03-12', 'uuu@yandex.ru', 'Программирование', '2025-11-01'), ('Уточкин Сергей', '1990-05-17', 'sutoch@yandex.ru', 'Философия', '2025-11-01');
+16:40:41
+insert into students ( name, birth_date, email, course_name, enrollment_date ) values ('Васильев Федор', '1989-03-12', 'vasya_f@yandex.ru', 'Программирование', '2025-11-01'), ('Успехова Удача', '0000-00-01', 'uuu@yandex.ru', 'Программирование', '2025-11-01'), ('Уточкин Сергей', '1990-05-17', 'sutoch@yandex.ru', 'Философия', '2025-11-01');
+16:40:17
+insert into students ( name, birth_date, email, course_name, enrollment_date ) values ('Васильев Федор', '1989-03-12', 'vasya_f@yandex.ru', 'Программирование', '2025-11-01'), ('Успехова Удача', '0000-00-01', 'uuu@yandex.ru', 'Программирование', '2025-11-01') ('Уточкин Сергей', '1990-05-17', 'sutoch@yandex.ru', 'Философия', '2025-11-01');
+16:39:46
+SELECT * FROM public.students ORDER BY id ASC
+16:30:29
+create table Students ( id serial primary key, name varchar(100) not null, birth_date date not null, email varchar(100) unique not null, course_name varchar(100) not null, enrollment_date date not null );
+16:30:07
+create table Students ( id serial primary key, name vahchar(100) not null, birth_date date not null, email varchar(100) unique not null, course_name varchar(100) not null, enrollment_date date not null );
+16:29:56
+create table Students ( id serial primary key, name vahchar(100) not null, birth_date date not null, email varchar(100) unique nott null, course_name varchar(100) not null, enrollment_date date not null );
+16:29:32
+create table Students ( id serial primary key, name vahchar(100) not null, birth_date date not null, email varchar(100) unique nott null, course_name varchar(100) not null, enrollment_date date not not );
+16:29:19
+select 
+	course_name,
+	Count(*) as number_of_students
+from Students
+group by course_name
+having count(*) > 1;
+Total rows:
+CRLF
+Ln 1, Col 1

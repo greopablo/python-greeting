@@ -1,0 +1,28 @@
+1. Создание таблиц:
+--------------------
+create table Authors (
+	AuthorID Integer,
+	FirstName Text,
+	LastName Text
+);
+
+create table Books(
+	BookID Integer,
+	Title Text,
+	LastName Text
+);
+
+2. Добавление данных:
+--------------------
+insert into Authors (AuthorID, FirstName, LastName) values (1, 'Александр', 'Пушкин');
+insert into Authors (AuthorID, FirstName, LastName) values (2, 'Николай', 'Гоголь');
+
+insert into Books (BookID, Title, AuthorID, Price) values (1, 'Руслан и Людмила', 1, 450.50);
+insert into Books (BookID, Title, AuthorID, Price) values (2, 'Евгений Онегин', 1, 500.00);
+insert into Books (BookID, Title, AuthorID, Price) values (3, 'Вий', 2, 380.75);
+
+3. Очистка данных из таблиц:
+---------------------
+delete from Books;
+delete from Authors;
+
